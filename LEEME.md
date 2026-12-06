@@ -1,5 +1,7 @@
 # Cuentas del Negocio
 
+**Dirección de la app:** https://jhonny02625.github.io/cuentas/
+
 App para el celular que sirve para anotar las **ventas** (efectivo o Nequi), los **gastos** y ver si el negocio está dejando **ganancia** o **pérdida**.
 
 - Gratis: no usa servidores de pago, ni cuentas, ni suscripciones.

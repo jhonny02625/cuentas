@@ -1,6 +1,8 @@
 :root {
   color-scheme: light;
   --cafe: #5b3a29;
+  --rosa: #f9c5d8;        /* fondo del encabezado */
+  --rosa-texto: #4a0e2e;  /* texto sobre el rosado (contraste ~11:1) */
   --cafe-claro: #f3ebe3;
   --crema: #faf6f1;
   --card: #ffffff;
@@ -36,17 +38,18 @@ h3 { font-size: 17px; margin: 22px 0 10px; }
 /* ---------- Encabezado y pestañas ---------- */
 .top {
   position: sticky; top: 0; z-index: 5;
-  background: var(--cafe); color: #fff;
+  background: var(--rosa); color: var(--rosa-texto);
+  border-bottom: 1px solid #efa9c3;
   display: flex; align-items: center; justify-content: space-between;
   padding: 10px 16px; padding-top: calc(10px + env(safe-area-inset-top));
 }
-.top h1 { font-size: 19px; margin: 0; }
-.top p { margin: 2px 0 0; font-size: 14px; opacity: .85; }
+.top h1 { font-size: 21px; margin: 0; letter-spacing: .2px; }
+.top p { margin: 2px 0 0; font-size: 14px; }
 .icon-btn {
-  background: rgba(255,255,255,.15); border: 0; border-radius: 12px;
+  background: rgba(255,255,255,.55); border: 0; border-radius: 12px;
   font-size: 22px; width: 46px; height: 46px;
 }
-.icon-btn.on { background: rgba(255,255,255,.35); }
+.icon-btn.on { background: #fff; box-shadow: inset 0 0 0 2px var(--rosa-texto); }
 
 main {
   max-width: 560px; margin: 0 auto;

@@ -1,6 +1,6 @@
 'use strict';
 /* =========================================================
-   Cuentas del Negocio — control de ventas, gastos y ganancias
+   Aromagia App — control de ventas, gastos y ganancias
    Todo se guarda en el celular (localStorage). Sin internet,
    sin cuentas, sin costos.
    ========================================================= */
@@ -530,7 +530,7 @@ async function restaurar(file) {
     S = normalize(data); save(); render();
     toast('✅ Cuentas recuperadas');
   } catch (e) {
-    alert('Ese archivo no es una copia válida de Cuentas del Negocio.');
+    alert('Ese archivo no es una copia válida de Aromagia App.');
   }
 }
 

@@ -1,6 +1,6 @@
 // Guarda la app en el celular para que abra sin internet.
 // Cuando cambies algún archivo, sube el número de versión.
-const CACHE = 'cuentas-negocio-v1';
+const CACHE = 'cuentas-negocio-v2';
 const ARCHIVOS = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',

@@ -1,4 +1,4 @@
-# Cuentas del Negocio
+# Aromagia App
 
 **Dirección de la app:** https://jhonny02625.github.io/cuentas/
 

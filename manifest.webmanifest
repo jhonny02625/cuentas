@@ -1,6 +1,6 @@
 {
-  "name": "Cuentas del Negocio",
-  "short_name": "Cuentas",
+  "name": "Aromagia App",
+  "short_name": "Aromagia",
   "description": "Control de ventas, gastos y ganancias del negocio",
   "lang": "es-CO",
   "start_url": "./",
@@ -8,7 +8,7 @@
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#faf6f1",
-  "theme_color": "#5b3a29",
+  "theme_color": "#f9c5d8",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
